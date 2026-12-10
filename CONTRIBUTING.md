@@ -1,7 +1,7 @@
 # Easy Anti-Cheat 1:1 DMA Firmware
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/EAC-Individual-DMA-Firmware-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/EAC-Individual-DMA-Firmware-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 A firmware emulation package that replicates Easy Anti-Cheat's 1:1 direct memory access behavior for testing and research environments.
